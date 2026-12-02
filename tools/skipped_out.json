@@ -624,6 +624,12 @@
   "reason": "页面没有岗位表附件"
  },
  {
+  "id": 130,
+  "title": "星海音乐学院2026年第三批公开招聘工作人员公告",
+  "sourceUrl": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4922776.html",
+  "reason": "附件解析不出岗位; 附件：星海音乐学院2026年第三批公开招聘工作人员岗位表: ReadTimeout"
+ },
+ {
   "id": 132,
   "title": "事业编制招聘",
   "sourceUrl": "https://rsc.gdufe.edu.cn/sybzzp/list.htm",
@@ -1479,7 +1485,7 @@
   "id": 286,
   "title": "广州大学创新创业学院“双创”专职教师公开招聘公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1017/5051.htm",
-  "reason": "公告页打不开: ReadTimeout"
+  "reason": "页面没有岗位表附件"
  },
  {
   "id": 287,
