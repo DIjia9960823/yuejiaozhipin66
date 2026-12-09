@@ -15,7 +15,7 @@
   "id": 4,
   "title": "深圳大学心理学院韩世辉特聘教授团队博士后招聘",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/25521.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 5,
@@ -57,7 +57,7 @@
   "id": 11,
   "title": "广州华商职业学院实训室管理员招聘启事",
   "sourceUrl": "https://rsc.gzhsvc.edu.cn/info/1065/1969.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 12,
@@ -147,7 +147,7 @@
   "id": 27,
   "title": "广州华商职业学院中医养生保健专业专任教师招聘公告",
   "sourceUrl": "https://rsc.gzhsvc.edu.cn/info/1065/1967.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 28,
@@ -189,7 +189,7 @@
   "id": 34,
   "title": "华南师范大学2026年北京站招聘会即将启动",
   "sourceUrl": "https://rsc.scnu.edu.cn/a/20261120/1034.html",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 35,
@@ -228,10 +228,16 @@
   "reason": "页面没有岗位表附件"
  },
  {
+  "id": 41,
+  "title": "广东实验中学湛江学校2026年秋季公开招聘工作人员公告",
+  "sourceUrl": "https://www.zhanjiang.gov.cn/zjsfw/bmdh/jyj/zwgk/tzgg/content/post_2248765.html",
+  "reason": "公告页打不开: ConnectionError"
+ },
+ {
   "id": 42,
   "title": "广州华商职业学院团委干事招聘",
   "sourceUrl": "https://rsc.gzhsvc.edu.cn/info/1065/1963.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 43,
@@ -256,6 +262,12 @@
   "title": "深圳大学金融科技学院陈海强特聘教授团队招聘副研究员启事",
   "sourceUrl": "https://hr.szu.edu.cn/info/1016/25411.htm",
   "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 48,
+  "title": "广州体育学院2026年第五批公开招聘非事业编制工作人员公告",
+  "sourceUrl": "https://zp.gzsport.edu.cn/zhaopin/job?project_id=55",
+  "reason": "附件解析不出岗位; 附件：广州体育学院2026年第五批公开招聘非事业编制工作人员: ConnectionError"
  },
  {
   "id": 49,
@@ -297,7 +309,7 @@
   "id": 55,
   "title": "广东创新科技职业学院2026年招聘公告",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1jd9oms9le7g4.shtml",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 56,
@@ -309,7 +321,7 @@
   "id": 57,
   "title": "广州华商职业学院2026年招聘启事",
   "sourceUrl": "https://rsc.gzhsvc.edu.cn/info/1065/1954.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 58,
@@ -423,7 +435,7 @@
   "id": 80,
   "title": "广东创新科技职业学院高层次人才招聘启事",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1j55lovgpi2va.shtml",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 81,
@@ -564,9 +576,15 @@
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 108,
-  "title": "广东建设职业技术学院2026年公开招聘博士研究生公告",
-  "sourceUrl": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4943820.html",
+  "id": 107,
+  "title": "广东松山职业技术学院2026年公开招聘博士研究生公告",
+  "sourceUrl": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4945757.html",
+  "reason": "附件解析不出岗位; 广东松山职业技术学院2026年公开招聘博士研究生岗位表: ReadTimeout"
+ },
+ {
+  "id": 109,
+  "title": "广州体育学院2026年第三批公开招聘非事业编制工作人员公告",
+  "sourceUrl": "https://zp.gzsport.edu.cn/zhaopin/job?project_id=52",
   "reason": "公告页打不开: ConnectionError"
  },
  {
@@ -591,7 +609,7 @@
   "id": 119,
   "title": "2026年8月培训学院公开招聘合同制工作人员公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2026/0803/c12802a241764/page.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 120,
@@ -645,7 +663,7 @@
   "id": 130,
   "title": "广东开放大学（广东理工职业学院）招聘厨师、点心师的启事",
   "sourceUrl": "https://www.gdpi.edu.cn/info/1020/45500.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 132,
@@ -669,7 +687,7 @@
   "id": 137,
   "title": "事业编制招聘",
   "sourceUrl": "https://rsc.gdufe.edu.cn/sybzzp/list.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 138,
@@ -705,7 +723,7 @@
   "id": 143,
   "title": "广东技术师范大学2026年公开招聘教学科研人员会议评审通知（一）",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5218.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 144,
@@ -768,10 +786,16 @@
   "reason": "页面没有岗位表附件"
  },
  {
+  "id": 155,
+  "title": "广州体育学院2026年第二批公开招聘事业单位工作人员公告",
+  "sourceUrl": "https://zp.gzsport.edu.cn/zhaopin/job?project_id=49",
+  "reason": "公告页打不开: ConnectionError"
+ },
+ {
   "id": 156,
   "title": "广东医科大学2026年公开招聘高层次人才公告（第一批）",
   "sourceUrl": "https://rsc.gdmu.edu.cn/info/1090/3212.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 157,
@@ -813,7 +837,7 @@
   "id": 165,
   "title": "广东开放大学（广东理工职业学院）招聘厨师、点心师和保安的启事",
   "sourceUrl": "https://www.gdpi.edu.cn/info/1020/44680.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 166,
@@ -834,6 +858,12 @@
   "reason": "页面没有岗位表附件"
  },
  {
+  "id": 169,
+  "title": "华南理工大学2026年实验技术人员公开招聘启事",
+  "sourceUrl": "https://www2.scut.edu.cn/hr/2026/0610/c4457a629645/page.htm",
+  "reason": "公告页打不开: ConnectionError"
+ },
+ {
   "id": 170,
   "title": "深圳大学材料学院“智能分子材料团队”招聘博士后",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/24221.htm",
@@ -843,7 +873,13 @@
   "id": 171,
   "title": "广东技术师范大学2026年科研团队博士后招聘启事（二）",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5209.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
+ },
+ {
+  "id": 172,
+  "title": "广东财经大学2026年公开招聘辅导员公告",
+  "sourceUrl": "https://rsc.gdufe.edu.cn/2026/0605/c7198a239988/page.htm",
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 173,
@@ -927,7 +963,7 @@
   "id": 189,
   "title": "广东技术师范大学2026年科研团队博士后、科研助理/研发工程师招聘启事 (2026/04/02)",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5156.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 190,
@@ -987,7 +1023,7 @@
   "id": 200,
   "title": "筑梦青春，“职”等你来|华南理工大学2026年春季专职辅导员 公开招聘启事",
   "sourceUrl": "https://www2.scut.edu.cn/hr/2026/0304/c4457a619030/page.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 201,
@@ -1035,7 +1071,7 @@
   "id": 208,
   "title": "广东技术师范大学退役军人教育发展研究院专任教师招聘公告",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5116.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 209,
@@ -1053,7 +1089,7 @@
   "id": 211,
   "title": "华南师范大学2026年公开招聘教辅人员公告",
   "sourceUrl": "https://rsc.scnu.edu.cn/a/20260116/1005.html",
-  "reason": "附件解析不出岗位; 附件1：华南师范大学2026年公开招聘教学辅助人员岗位需求表: HTTPError"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 212,
@@ -1077,7 +1113,7 @@
   "id": 215,
   "title": "广州大学2026年第一次公开招聘事业编制辅导员公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1018/8011.htm",
-  "reason": "公告页打不开: ReadTimeout"
+  "reason": "页面没有岗位表附件"
  },
  {
   "id": 216,
@@ -1107,7 +1143,7 @@
   "id": 220,
   "title": "广东财经大学2025年集中公开招聘高层次和急需紧缺人才（第三轮）资格复审结果及有关事项公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/1225/c12800a232300/page.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 221,
@@ -1215,7 +1251,7 @@
   "id": 238,
   "title": "广东技术师范大学2025年公开招聘高层次和急需紧缺人才第二轮滚动招聘资格复审公告",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5007.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 239,
@@ -1227,7 +1263,7 @@
   "id": 240,
   "title": "广东创新科技职业学院2025年招聘公告（截止至2025.12.22）",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1j55kpt9mdq8r.shtml",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 241,
@@ -1275,7 +1311,7 @@
   "id": 248,
   "title": "华南理工大学2025年度管理助理、教学助理岗位招聘启事(实时更新）",
   "sourceUrl": "https://www2.scut.edu.cn/hr/2025/0725/c4457a621754/page.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 249,
@@ -1311,7 +1347,7 @@
   "id": 254,
   "title": "广州华商学院后勤保卫处副处长招聘启事",
   "sourceUrl": "https://www.gzhs.edu.cn/info/1054/8005.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 255,
@@ -1329,7 +1365,7 @@
   "id": 257,
   "title": "广东财经大学2025年集中公开招聘高层次和急需紧缺人才资格复审结果等有关事项的公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/0618/c7198a222499/page.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 259,
@@ -1383,13 +1419,13 @@
   "id": 267,
   "title": "广东医科大学2025年公开招聘事业编制工作人员公告",
   "sourceUrl": "https://rsc.gdmu.edu.cn/info/1090/2132.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 268,
   "title": "关于广东财经大学2025年公开招聘辅导员报名确认等有关事项的公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/0328/c12801a217675/page.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 269,
@@ -1479,13 +1515,13 @@
   "id": 284,
   "title": "针灸康复临床医学院招聘1名合同制工作人员",
   "sourceUrl": "https://rsc.gzucm.edu.cn/info/1012/4183.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 285,
   "title": "华南师范大学诚聘海内外优秀人才（长期有效）",
   "sourceUrl": "https://rsc.scnu.edu.cn/a/20241223/959.html",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 286,
@@ -1509,7 +1545,7 @@
   "id": 289,
   "title": "广东创新科技职业学院高层次人才招聘启事（截止至2025.1.15）",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1i7njbfru75h0.shtml",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 290,
@@ -1557,7 +1593,7 @@
   "id": 297,
   "title": "广州大学电子与通信工程学院信息（通信）专业人才招聘公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1016/4881.htm",
-  "reason": "公告页打不开: ReadTimeout"
+  "reason": "页面没有岗位表附件"
  },
  {
   "id": 298,
@@ -1569,13 +1605,13 @@
   "id": 299,
   "title": "广东财经大学面向海内外公开招聘院长公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2022/0712/c12800a163965/page.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 300,
   "title": "我为师生办实事——组织召开教研、教学系列岗位招聘及新教师一站式报到等信息系统培训会",
   "sourceUrl": "https://www2.scut.edu.cn/hr/2022/0302/c4437a461814/page.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 301,
@@ -1605,6 +1641,6 @@
   "id": 305,
   "title": "广东交通职业技术学院高层次人才引进、遴选及考核办法（试行）",
   "sourceUrl": "https://rsc.gdcp.edu.cn/info/1151/5422.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  }
 ]
