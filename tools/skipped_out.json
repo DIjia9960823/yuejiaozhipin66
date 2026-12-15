@@ -81,7 +81,7 @@
   "id": 15,
   "title": "关于东莞理工学院2026年公开招聘专职辅",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/8253.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 16,
@@ -177,7 +177,7 @@
   "id": 32,
   "title": "深圳北理莫斯科大学2026年物理数学系招聘公告-2026/12/11截止2026-11-23",
   "sourceUrl": "https://www.smbu.edu.cn/info/4561/143921.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 33,
@@ -244,12 +244,6 @@
   "title": "广州体育学院公开招聘网",
   "sourceUrl": "https://zp.gzsport.edu.cn/zhaopin/index",
   "reason": "页面没有岗位表附件"
- },
- {
-  "id": 45,
-  "title": "2026年秋季湛江市教育局直属事业单位公开招聘工作人员资格复审公告",
-  "sourceUrl": "https://www.zhanjiang.gov.cn/zjsfw/bmdh/jyj/zwgk/tzgg/content/post_2246497.html",
-  "reason": "附件解析不出岗位"
  },
  {
   "id": 47,
@@ -393,7 +387,7 @@
   "id": 75,
   "title": "深圳北理莫斯科大学2026年艺术中心招聘公告-2026/10/30截止2026-10-12",
   "sourceUrl": "https://www.smbu.edu.cn/info/4561/140501.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 76,
@@ -447,7 +441,7 @@
   "id": 84,
   "title": "深圳北理莫斯科大学2026年儿童青少年计算精神健康团队科研助理招聘公告-2026/10/15截止2026-09-21",
   "sourceUrl": "https://www.smbu.edu.cn/info/4561/139951.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 85,
@@ -459,7 +453,7 @@
   "id": 86,
   "title": "深圳北理莫斯科大学2026年条件保障部招聘公告-2026/10/23截止2026-09-21",
   "sourceUrl": "https://www.smbu.edu.cn/info/4561/139931.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 87,
@@ -546,6 +540,12 @@
   "reason": "页面没有岗位表附件"
  },
  {
+  "id": 103,
+  "title": "广东石油化工学院2026年公开招聘辅导员（第二批）公告",
+  "sourceUrl": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4949166.html",
+  "reason": "附件解析不出岗位; 附件：1.广东石油化工学院2026年公开招聘辅导员（第二批）: ReadTimeout"
+ },
+ {
   "id": 104,
   "title": "广州市番禺区教育局2026学年上学期公开招聘公办中小学编外教师公告",
   "sourceUrl": "http://www.panyu.gov.cn/gzpyjy/gkmlpt/content/10/10982/post_10982877.html",
@@ -582,12 +582,6 @@
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 118,
-  "title": "广东药科大学2026年公开招聘专业技术人员公告",
-  "sourceUrl": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4938298.html",
-  "reason": "附件解析不出岗位; 1. 广东药科大学2026年公开招聘专业技术人员岗位表: ReadTimeout"
- },
- {
   "id": 119,
   "title": "2026年8月培训学院公开招聘合同制工作人员公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2026/0803/c12802a241764/page.htm",
@@ -609,7 +603,7 @@
   "id": 123,
   "title": "广州科技职业技术大学2026年暑期招聘公告",
   "sourceUrl": "https://www.gkd.edu.cn/rsc/contents/409/46386.html",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 124,
@@ -777,7 +771,7 @@
   "id": 157,
   "title": "东莞理工学院2026年公开招聘专职辅导员",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1018/8013.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 160,
@@ -789,7 +783,7 @@
   "id": 161,
   "title": "东莞理工学院2026年公开招聘专职辅导员公告",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/8003.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 162,
@@ -951,7 +945,7 @@
   "id": 193,
   "title": "关于校内招聘国际学院教学秘书的公告",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/7763.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 194,
@@ -1071,7 +1065,7 @@
   "id": 214,
   "title": "东莞理工学院2025年第二批招聘聘用人员资格审查结果及有关事项公告",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/7583.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 215,
@@ -1305,7 +1299,7 @@
   "id": 253,
   "title": "东莞理工学院2025年第一批招聘聘用人员公告",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1018/7033.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 254,
@@ -1377,7 +1371,7 @@
   "id": 266,
   "title": "东莞理工学院产业兼职教师选聘公告（第一批）",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1018/6803.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 267,
@@ -1407,7 +1401,7 @@
   "id": 271,
   "title": "广州大学2025年第一次公开招聘编制内管理和教辅人员公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1018/5121.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 272,
