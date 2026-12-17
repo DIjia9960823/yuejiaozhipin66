@@ -81,7 +81,7 @@
   "id": 15,
   "title": "关于东莞理工学院2026年公开招聘专职辅",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/8253.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 16,
@@ -558,12 +558,6 @@
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 108,
-  "title": "广东建设职业技术学院2026年公开招聘博士研究生公告",
-  "sourceUrl": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4943820.html",
-  "reason": "公告页打不开: ReadTimeout"
- },
- {
   "id": 110,
   "title": "广州城建职业学院学生处（清远校区）职员招聘公告",
   "sourceUrl": "https://rsw.gzccc.edu.cn/info/1028/3659.htm",
@@ -574,18 +568,6 @@
   "title": "广州华立学院2026-2027学年专任教师招聘启事",
   "sourceUrl": "https://www.hualixy.edu.cn/xsh__rczp1/rczp/content_82478",
   "reason": "页面没有岗位表附件"
- },
- {
-  "id": 115,
-  "title": "江门市艺术中学公开选聘教师公告",
-  "sourceUrl": "http://www.jiangmen.gov.cn/bmpd/jmsjyj/zwgk/tzgg/content/post_3532531.html",
-  "reason": "页面没有岗位表附件"
- },
- {
-  "id": 116,
-  "title": "广州中医药大学2026年第二批公开招聘工作人员公告",
-  "sourceUrl": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4939049.html",
-  "reason": "附件解析不出岗位; 广州中医药大学2026年第二批公开招聘工作人员岗位表: ReadTimeout"
  },
  {
   "id": 117,
@@ -615,7 +597,7 @@
   "id": 123,
   "title": "广州科技职业技术大学2026年暑期招聘公告",
   "sourceUrl": "https://www.gkd.edu.cn/rsc/contents/409/46386.html",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 124,
@@ -783,7 +765,7 @@
   "id": 157,
   "title": "东莞理工学院2026年公开招聘专职辅导员",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1018/8013.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 160,
@@ -795,7 +777,7 @@
   "id": 161,
   "title": "东莞理工学院2026年公开招聘专职辅导员公告",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/8003.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 162,
@@ -957,7 +939,7 @@
   "id": 193,
   "title": "关于校内招聘国际学院教学秘书的公告",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/7763.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 194,
@@ -1077,19 +1059,19 @@
   "id": 214,
   "title": "东莞理工学院2025年第二批招聘聘用人员资格审查结果及有关事项公告",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/7583.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 215,
   "title": "广州大学2026年第一次公开招聘事业编制辅导员公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1018/8011.htm",
-  "reason": "公告页打不开: ReadTimeout"
+  "reason": "页面没有岗位表附件"
  },
  {
   "id": 216,
   "title": "广州大学2026年第一次公开招聘合同制A岗工作人员公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1018/8021.htm",
-  "reason": "公告页打不开: ReadTimeout"
+  "reason": "页面没有岗位表附件"
  },
  {
   "id": 217,
@@ -1269,7 +1251,7 @@
   "id": 246,
   "title": "广州理工学院人文与教育学院院长、副院长及管理干部岗位招聘启事",
   "sourceUrl": "https://www.gzist.edu.cn/info/1376/20914.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 247,
@@ -1311,7 +1293,7 @@
   "id": 253,
   "title": "东莞理工学院2025年第一批招聘聘用人员公告",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1018/7033.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 254,
@@ -1383,7 +1365,7 @@
   "id": 266,
   "title": "东莞理工学院产业兼职教师选聘公告（第一批）",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1018/6803.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 267,
@@ -1563,7 +1545,7 @@
   "id": 297,
   "title": "广州大学电子与通信工程学院信息（通信）专业人才招聘公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1016/4881.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 298,
