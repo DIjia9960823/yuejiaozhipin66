@@ -582,6 +582,12 @@
   "reason": "页面没有岗位表附件"
  },
  {
+  "id": 113,
+  "title": "广东石油化工学院2026年公开招聘辅导员（第二批）公告",
+  "sourceUrl": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4949166.html",
+  "reason": "附件解析不出岗位; 附件：1.广东石油化工学院2026年公开招聘辅导员（第二批）: ReadTimeout"
+ },
+ {
   "id": 114,
   "title": "广州市番禺区教育局2026学年上学期公开招聘公办中小学编外教师公告",
   "sourceUrl": "http://www.panyu.gov.cn/gzpyjy/gkmlpt/content/10/10982/post_10982877.html",
@@ -616,6 +622,12 @@
   "title": "广州华立学院2026-2027学年专任教师招聘启事",
   "sourceUrl": "https://www.hualixy.edu.cn/xsh__rczp1/rczp/content_82478",
   "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 127,
+  "title": "广州中医药大学2026年第二批公开招聘工作人员公告",
+  "sourceUrl": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4939049.html",
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 128,
@@ -1365,7 +1377,7 @@
   "id": 268,
   "title": "广州大学2025年第一次公开招聘合同制A岗工作人员公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1018/5111.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 269,
