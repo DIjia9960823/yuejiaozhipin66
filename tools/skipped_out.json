@@ -39,7 +39,7 @@
   "id": 7,
   "title": "教学科研系列招聘公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/rczp/jxkyxlzpgg.htm",
-  "reason": "公告页打不开: ReadTimeout"
+  "reason": "页面没有岗位表附件"
  },
  {
   "id": 8,
@@ -183,7 +183,7 @@
   "id": 34,
   "title": "深圳北理莫斯科大学2026年计算数学与控制系博士后招聘公告-2026/12/30截止2026-12-10",
   "sourceUrl": "https://www.smbu.edu.cn/info/4561/145671.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 35,
@@ -489,7 +489,7 @@
   "id": 93,
   "title": "深圳北理莫斯科大学2026年艺术中心招聘公告-2026/10/30截止2026-10-12",
   "sourceUrl": "https://www.smbu.edu.cn/info/4561/140501.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 94,
