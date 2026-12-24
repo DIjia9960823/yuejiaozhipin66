@@ -12,543 +12,537 @@
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 3,
-  "title": "华南师范大学2026年公开招聘教辅人员公告（第二批）",
-  "sourceUrl": "https://rsc.scnu.edu.cn/a/20261222/1035.html",
-  "reason": "附件解析不出岗位; 附件1：华南师范大学2026年招聘预聘制人员岗位需求表（第二: HTTPError"
- },
- {
   "id": 4,
-  "title": "深圳大学转发​深圳大学附属中学2026年12月面向2027年应届毕业生公开招聘教师公告",
-  "sourceUrl": "https://hr.szu.edu.cn/info/1013/25601.htm",
+  "title": "华南师范大学保卫处招聘非事业编制安保人员启事",
+  "sourceUrl": "https://rsc.scnu.edu.cn/a/20261224/1036.html",
   "reason": "页面没有岗位表附件"
  },
  {
   "id": 5,
-  "title": "深圳大学土木学院Daniel Dias特聘教授团队招聘副研究员",
-  "sourceUrl": "https://hr.szu.edu.cn/info/1016/25591.htm",
-  "reason": "页面没有岗位表附件"
- },
- {
-  "id": 6,
-  "title": "深圳大学土木与交通工程学院Daniel Dias特聘教授团队招聘副研究员",
-  "sourceUrl": "https://hr.szu.edu.cn/info/1016/25581.htm",
-  "reason": "页面没有岗位表附件"
- },
- {
-  "id": 7,
   "title": "教学科研系列招聘公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/rczp/jxkyxlzpgg.htm",
   "reason": "页面没有岗位表附件"
  },
  {
+  "id": 6,
+  "title": "12-242026广东江门南粤学院2026-2027学年招聘公告（第3批）查看详情>>",
+  "sourceUrl": "https://www1.bitzh.edu.cn:8081/info/3103/5951.htm",
+  "reason": "公告页打不开: SSLError"
+ },
+ {
+  "id": 7,
+  "title": "广东医科大学非事业编制人员招聘启事",
+  "sourceUrl": "https://www.gdmu.edu.cn/info/1171/77502.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
   "id": 8,
+  "title": "华南师范大学2026年公开招聘教辅人员公告（第二批）",
+  "sourceUrl": "https://rsc.scnu.edu.cn/a/20261222/1035.html",
+  "reason": "附件解析不出岗位; 附件1：华南师范大学2026年招聘预聘制人员岗位需求表（第二: HTTPError"
+ },
+ {
+  "id": 9,
+  "title": "深圳大学转发​深圳大学附属中学2026年12月面向2027年应届毕业生公开招聘教师公告",
+  "sourceUrl": "https://hr.szu.edu.cn/info/1013/25601.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 10,
+  "title": "深圳大学土木学院Daniel Dias特聘教授团队招聘副研究员",
+  "sourceUrl": "https://hr.szu.edu.cn/info/1016/25591.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 11,
+  "title": "深圳大学土木与交通工程学院Daniel Dias特聘教授团队招聘副研究员",
+  "sourceUrl": "https://hr.szu.edu.cn/info/1016/25581.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 12,
   "title": "广东交通职业技术学院2026年招聘专职督导员公告",
   "sourceUrl": "https://www.gdcp.edu.cn/info/1391/141971.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 9,
+  "id": 13,
   "title": "东莞理工学院2026年公开招聘专职辅导员",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/8323.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 10,
+  "id": 14,
   "title": "高层次人才招聘",
   "sourceUrl": "https://www.gdpu.edu.cn/rczp/gccrczp.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 11,
+  "id": 15,
   "title": "非教学科研人员招聘",
   "sourceUrl": "https://www2.scut.edu.cn/hr/4467/list.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 13,
-  "title": "2026年12月总务后勤部公寓中心公开招聘非事业编制工作人员的启事",
-  "sourceUrl": "https://rsc.gdufs.edu.cn/info/1016/13969.htm",
-  "reason": "页面没有岗位表附件"
- },
- {
-  "id": 14,
+  "id": 17,
   "title": "广东南方职业学院招聘启事",
   "sourceUrl": "https://www.gdnfu.edu.cn/a/xingzhengjigou/renshichu/bumenxinwen/24332.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 15,
+  "id": 18,
   "title": "韶关学院总务后勤部2026年12月公开招聘合同制",
   "sourceUrl": "https://www.sgu.edu.cn:443/rczpw/info/1031/3952.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 16,
+  "id": 19,
   "title": "人工智能学院招聘辅助管理岗1名【2026年12月】",
   "sourceUrl": "https://hr.szu.edu.cn/info/1016/25571.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 17,
+  "id": 20,
   "title": "2026年12月校医院公开招聘非事业编制工作人员的启事",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1016/13959.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 18,
+  "id": 21,
   "title": "广州华商职业学院心理教师招聘",
   "sourceUrl": "https://rsc.gzhsvc.edu.cn/info/1065/1973.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 19,
+  "id": 22,
   "title": "广东外语外贸大学2027年招聘青年副研究员（博士后）简章",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/13949.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 20,
+  "id": 23,
   "title": "深圳大学深圳市纳米生物传感技术重点实验室（筹）博士后招聘",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/25561.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 21,
+  "id": 24,
   "title": "深圳北理莫斯科大学2026年计算数学与控制系（中心）教学科研岗招聘公告-2026/12/31截止2026-12-16",
   "sourceUrl": "https://www.smbu.edu.cn/info/4561/146081.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 22,
+  "id": 25,
   "title": "广东交通职业技术学院2026年第三批公开招聘事业单位工作人员公告",
   "sourceUrl": "https://www.gdcp.edu.cn/info/1391/141631.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 24,
+  "id": 27,
   "title": "广州应用科技学院职能部门招聘公告  （2026年12月）",
   "sourceUrl": "http://www.gzasc.edu.cn/rsc/info/1231/4561.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 26,
+  "id": 29,
   "title": "非事业编制招聘",
   "sourceUrl": "https://rsc.gdufe.edu.cn/fsybzzp/list.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 27,
+  "id": 30,
   "title": "行政教辅岗招聘",
   "sourceUrl": "http://www.gzasc.edu.cn/rsc/rczp/xzjfgzp.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 28,
+  "id": 31,
   "title": "深圳大学经济学院陈锦濠特聘教授团队博士后招聘",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/25541.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 29,
+  "id": 32,
   "title": "广东创新科技职业学院（本土化心理咨询实战技术研究院）2026年招聘公告",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1k9em7actgril.shtml",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 30,
+  "id": 33,
   "title": "广东白云学院学科带头人招聘公告",
   "sourceUrl": "https://rlzy.baiyunu.edu.cn/info/1554/5298.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 31,
+  "id": 34,
   "title": "广东白云学院优秀硕士招聘公告",
   "sourceUrl": "https://rlzy.baiyunu.edu.cn/info/1554/5278.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 32,
+  "id": 35,
   "title": "广东白云学院银龄教师招聘公告",
   "sourceUrl": "https://rlzy.baiyunu.edu.cn/info/1554/5268.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 33,
+  "id": 36,
   "title": "广东白云学院博士招聘公告",
   "sourceUrl": "https://rlzy.baiyunu.edu.cn/info/1554/5308.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 34,
+  "id": 37,
   "title": "深圳北理莫斯科大学2026年计算数学与控制系博士后招聘公告-2026/12/30截止2026-12-10",
   "sourceUrl": "https://www.smbu.edu.cn/info/4561/145671.htm",
-  "reason": "公告页打不开: ReadTimeout"
+  "reason": "页面没有岗位表附件"
  },
  {
-  "id": 35,
+  "id": 38,
   "title": "广东科技学院公开招聘数学教师公告",
   "sourceUrl": "https://www.gdust.edu.cn/rsc/rsc/20261124/6993.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 36,
+  "id": 39,
   "title": "南方医科大学2026年附属医院公开招聘",
   "sourceUrl": "http://portal.smu.edu.cn/renshi/info/1082/11379.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 37,
+  "id": 40,
   "title": "8.5万+岗位“薪”意满满！深圳重磅招聘会来了",
   "sourceUrl": "http://www.gzzjxy.edu.cn/news/show-15426.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 38,
+  "id": 41,
   "title": "广东工业大学集成电路学院博士后招聘公告",
   "sourceUrl": "https://hr.gdut.edu.cn/info/1078/1858.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 39,
+  "id": 42,
   "title": "深圳大学心理学院韩世辉特聘教授团队博士后招聘",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/25521.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 40,
+  "id": 43,
   "title": "深圳大学心理学院徐敏教授团队博士后招聘",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/25511.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 41,
+  "id": 44,
   "title": "深圳大学心理学院韩传亮课题组与齐亚菲课题组联合诚聘博士后",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/25501.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 42,
+  "id": 45,
   "title": "深圳大学食品技术与加工研发中心博士后招聘",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/25491.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 43,
+  "id": 46,
   "title": "广州华商职业学院实训室管理员招聘启事",
   "sourceUrl": "https://rsc.gzhsvc.edu.cn/info/1065/1969.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 44,
+  "id": 47,
   "title": "202612/072026年广州中医药大学科研助理招聘公告（第七批）",
   "sourceUrl": "https://www.gzucm.edu.cn/info/1461/127011.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 45,
+  "id": 48,
   "title": "12-052026广东江门南粤学院2026-2027学年招聘公告（第2批）查看详情>>",
   "sourceUrl": "https://www1.bitzh.edu.cn:8081/info/3103/5781.htm",
   "reason": "公告页打不开: SSLError"
  },
  {
-  "id": 46,
+  "id": 49,
   "title": "关于东莞理工学院2026年公开招聘专职辅",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/8253.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 47,
+  "id": 50,
   "title": "[12-04]关于公布广东石油化工学院2026年人才招聘",
   "sourceUrl": "https://site.gdupt.edu.cn/renshichu/info/1045/6460.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 48,
+  "id": 51,
   "title": "广东工业大学2026年公开招聘聘用制职员部门岗位能力测试安排（持续更新）",
   "sourceUrl": "https://hr.gdut.edu.cn/info/1077/1856.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 49,
+  "id": 52,
   "title": "关于面向校内招聘管理人员的通知",
   "sourceUrl": "https://rlzy.baiyunu.edu.cn/info/1534/5498.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 50,
+  "id": 53,
   "title": "12-012026广东江门南粤学院2026-2027学年招聘公告查看详情>>",
   "sourceUrl": "https://www1.bitzh.edu.cn:8081/info/3103/5681.htm",
   "reason": "公告页打不开: SSLError"
  },
  {
-  "id": 51,
-  "title": "广东外语外贸大学南国商学院  消防控制室操作员招聘启事（急招）",
-  "sourceUrl": "https://www.gwng.edu.cn/rsc/2026/1130/c992a113151/page.htm",
-  "reason": "页面没有岗位表附件"
- },
- {
-  "id": 52,
+  "id": 54,
   "title": "【教师招聘】广州软件学院师资人才招聘启事",
   "sourceUrl": "https://www.gzus.edu.cn/info/1068/5873.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 53,
+  "id": 55,
+  "title": "广东外语外贸大学南国商学院  消防控制室操作员招聘启事（急招）",
+  "sourceUrl": "https://www.gwng.edu.cn/rsc/2026/1130/c992a113151/page.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 56,
   "title": "深圳大学心理学院李琼玲课题组招聘研究助理",
   "sourceUrl": "https://hr.szu.edu.cn/info/1016/25481.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 54,
+  "id": 57,
   "title": "深圳大学AIE研究中心招聘副研究员（1名）",
   "sourceUrl": "https://hr.szu.edu.cn/info/1016/25471.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 55,
+  "id": 58,
   "title": "广州应用科技学院中层干部招聘公告  （2026年11月）",
   "sourceUrl": "http://www.gzasc.edu.cn/rsc/info/1211/3541.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 56,
+  "id": 59,
   "title": "广州华商职业学院中医养生保健专业专任教师招聘公告",
   "sourceUrl": "https://rsc.gzhsvc.edu.cn/info/1065/1967.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 57,
+  "id": 60,
   "title": "广东外语外贸大学南国商学院  2026年体育部教师招聘启事（急招）",
   "sourceUrl": "https://www.gwng.edu.cn/rsc/2026/1125/c992a112864/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 58,
+  "id": 61,
   "title": "广东外语外贸大学南国商学院  2026年马克思主义学院招聘启事",
   "sourceUrl": "https://www.gwng.edu.cn/rsc/2026/1125/c992a112867/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 59,
+  "id": 62,
   "title": "行政人员招聘",
   "sourceUrl": "https://www.gtiit.edu.cn/recruit.aspx",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 60,
+  "id": 63,
   "title": "华南师范大学2026年北京站招聘会即将启动",
   "sourceUrl": "https://rsc.scnu.edu.cn/a/20261120/1034.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 61,
+  "id": 64,
   "title": "广东工商职业技术大学2026年11月至12月招聘会参会安排",
   "sourceUrl": "https://rlzy.gdbtu.edu.cn/info/1162/6521.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 63,
+  "id": 66,
   "title": "广州华商职业学院团委干事招聘",
   "sourceUrl": "https://rsc.gzhsvc.edu.cn/info/1065/1963.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 64,
+  "id": 67,
   "title": "深圳大学吴宗泽特聘教授团队招聘副研究员",
   "sourceUrl": "https://hr.szu.edu.cn/info/1016/25431.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 65,
+  "id": 68,
   "title": "广州体育学院公开招聘网",
   "sourceUrl": "https://zp.gzsport.edu.cn/zhaopin/index",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 68,
+  "id": 71,
   "title": "深圳大学金融科技学院陈海强特聘教授团队招聘副研究员启事",
   "sourceUrl": "https://hr.szu.edu.cn/info/1016/25411.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 70,
-  "title": "韶关学院总务后勤部专职驾驶员招聘公告",
-  "sourceUrl": "https://www.sgu.edu.cn:443/rczpw/info/1031/3932.htm",
-  "reason": "页面没有岗位表附件"
- },
- {
-  "id": 71,
+  "id": 73,
   "title": "深圳信息职业技术大学中德机器人学院科研助理招聘启事（一）",
   "sourceUrl": "https://www.suit-sz.edu.cn/info/1102/18832.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 72,
+  "id": 74,
+  "title": "韶关学院总务后勤部专职驾驶员招聘公告",
+  "sourceUrl": "https://www.sgu.edu.cn:443/rczpw/info/1031/3932.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 75,
   "title": "肇庆学院2026年11月招聘科研助理公告",
   "sourceUrl": "https://rsc.zqu.edu.cn/info/2612/3741.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 73,
+  "id": 76,
   "title": "深圳大学心理学院徐敏课题组诚聘科研助理1名",
   "sourceUrl": "https://hr.szu.edu.cn/info/1016/25381.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 74,
+  "id": 77,
   "title": "非专任教师招聘",
   "sourceUrl": "https://rsc.zqu.edu.cn/rczp/fzrjszp.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 75,
+  "id": 78,
   "title": "茂名职业技术学院2026年度招聘教师（第二批）和2026年下半年",
   "sourceUrl": "https://www.mmpt.edu.cn/rsc/info/1003/1824.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 76,
+  "id": 79,
   "title": "广东创新科技职业学院2026年招聘公告",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1jd9oms9le7g4.shtml",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 77,
+  "id": 80,
   "title": "[11-05]关于公布广东石油化工学院2026年人才招聘",
   "sourceUrl": "https://site.gdupt.edu.cn/renshichu/info/1045/6450.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 78,
+  "id": 81,
   "title": "百万英才汇南粤--广东工业大学高层次人才招聘简章 2026-11-03",
   "sourceUrl": "https://hr.gdut.edu.cn/info/1073/1195.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 79,
+  "id": 82,
   "title": "广东外语外贸大学南国商学院2026年博士招聘启事",
   "sourceUrl": "https://www.gwng.edu.cn/rsc/2026/0402/c992a105629/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 80,
+  "id": 83,
   "title": "深圳大学土木与交通工程学院刘桐旭教授团队博士后招聘",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/25351.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 81,
+  "id": 84,
   "title": "深圳大学金融科技学院博士后招聘简章",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/25321.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 82,
+  "id": 85,
   "title": "深圳大学高等研究院伍若楠课题组博士后招聘",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/25311.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 83,
+  "id": 86,
   "title": "[10-24]广东石油化工学院2026年公开招聘辅导员（",
   "sourceUrl": "https://site.gdupt.edu.cn/renshichu/info/1045/6439.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 85,
+  "id": 88,
   "title": "广东外语外贸大学南国商学院 2026年网络与信息中心招聘启事",
   "sourceUrl": "https://www.gwng.edu.cn/rsc/2026/1022/c992a111653/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 86,
-  "title": "[10-22]广东石油化工学院2026年公开招聘辅导员（",
-  "sourceUrl": "https://site.gdupt.edu.cn/renshichu/info/1045/6438.htm",
-  "reason": "页面没有岗位表附件"
- },
- {
-  "id": 90,
+  "id": 92,
   "title": "肇庆学院公开招聘劳动合同制工作人员启事",
   "sourceUrl": "https://rsc.zqu.edu.cn/info/2612/3731.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 91,
+  "id": 93,
   "title": "202610/152026年广州中医药大学科研助理招聘公告（第六批）",
   "sourceUrl": "https://www.gzucm.edu.cn/info/1461/124541.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 92,
-  "title": "[10-15]广东石油化工学院2026年公开招聘辅导员（",
-  "sourceUrl": "https://site.gdupt.edu.cn/renshichu/info/1045/6428.htm",
+  "id": 94,
+  "title": "深圳北理莫斯科大学2026年艺术中心招聘公告-2026/10/30截止2026-10-12",
+  "sourceUrl": "https://www.smbu.edu.cn/info/4561/140501.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 93,
-  "title": "深圳北理莫斯科大学2026年艺术中心招聘公告-2026/10/30截止2026-10-12",
-  "sourceUrl": "https://www.smbu.edu.cn/info/4561/140501.htm",
-  "reason": "公告页打不开: ReadTimeout"
- },
- {
-  "id": 94,
+  "id": 95,
   "title": "广东科技学院公开招聘心理咨询中心干事公告",
   "sourceUrl": "https://www.gdust.edu.cn/rsc/rsc/20261009/6989.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 95,
+  "id": 96,
   "title": "广东科技学院公开招聘紧缺人才公告",
   "sourceUrl": "https://www.gdust.edu.cn/rsc/rsc/20260725/6983.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 96,
+  "id": 97,
   "title": "教务处工作人员招聘启事",
   "sourceUrl": "https://www.suit-sz.edu.cn/info/1102/18749.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 97,
+  "id": 98,
   "title": "广东外语外贸大学南国商学院2026年文化与传播学院招聘启事（急招）",
   "sourceUrl": "https://www.gwng.edu.cn/rsc/2026/0930/c992a111172/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 98,
+  "id": 99,
   "title": "广东创新科技职业学院高层次人才招聘启事",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1j55lovgpi2va.shtml",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 99,
+  "id": 100,
   "title": "深圳大学传播学院“百人计划”教授虞鑫团队博士后招聘",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/24811.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 100,
+  "id": 101,
   "title": "大湾区电影学院副院长招聘公告2026-09-23",
   "sourceUrl": "https://rsc.scauzj.edu.cn/rczp/webinfo/2026/09/1790908645586197.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 101,
+  "id": 102,
   "title": "深圳北理莫斯科大学2026年儿童青少年计算精神健康团队科研助理招聘公告-2026/10/15截止2026-09-21",
   "sourceUrl": "https://www.smbu.edu.cn/info/4561/139951.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 102,
+  "id": 103,
   "title": "深圳北理莫斯科大学2026年人工智能研究院儿童青少年计算精神健康团队招聘公告-长期招聘2026-09-21",
   "sourceUrl": "https://www.smbu.edu.cn/info/4561/139941.htm",
-  "reason": "页面没有岗位表附件"
- },
- {
-  "id": 103,
-  "title": "计算机与软件学院科研项目助理招聘启事",
-  "sourceUrl": "https://www.suit-sz.edu.cn/info/1102/18689.htm",
   "reason": "页面没有岗位表附件"
  },
  {
@@ -571,14 +565,14 @@
  },
  {
   "id": 107,
-  "title": "人才招聘Careers",
-  "sourceUrl": "https://rczpw.suat-sz.edu.cn/rczp/zqzpgw.htm",
+  "title": "专任教师招聘",
+  "sourceUrl": "https://rsc.zqu.edu.cn/rczp/zrjszp.htm",
   "reason": "页面没有岗位表附件"
  },
  {
   "id": 108,
-  "title": "专任教师招聘",
-  "sourceUrl": "https://rsc.zqu.edu.cn/rczp/zrjszp.htm",
+  "title": "人才招聘Careers",
+  "sourceUrl": "https://rczpw.suat-sz.edu.cn/rczp/zqzpgw.htm",
   "reason": "页面没有岗位表附件"
  },
  {
@@ -699,7 +693,7 @@
   "id": 134,
   "title": "广州科技职业技术大学2026年暑期招聘公告",
   "sourceUrl": "https://www.gkd.edu.cn/rsc/contents/409/46386.html",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 135,
@@ -864,525 +858,537 @@
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 168,
+  "id": 167,
   "title": "广东医科大学2026年公开招聘高层次人才公告（第一批）",
   "sourceUrl": "https://rsc.gdmu.edu.cn/info/1090/3212.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 171,
+  "id": 170,
   "title": "东莞理工学院2026年公开招聘专职辅导员公告",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/8003.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 172,
+  "id": 171,
   "title": "2026年6月外国语学院歌德语言中心公开招聘合同制工作人员公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2026/0617/c12802a240479/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 173,
+  "id": 172,
   "title": "广东创新科技职业学院活动策划导演岗招聘公告",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1jmmol2mu75o1.shtml",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 175,
+  "id": 174,
   "title": "广东技术师范大学2026年科研团队博士后招聘启事（二）",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5209.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 177,
+  "id": 176,
   "title": "广东外语外贸大学南国商学院2026年国际合作与交流处招聘启事",
   "sourceUrl": "https://www.gwng.edu.cn/rsc/2026/0604/c992a108752/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 178,
+  "id": 177,
   "title": "广东外语外贸大学南国商学院  2026年西语学院招聘启事",
   "sourceUrl": "https://www.gwng.edu.cn/rsc/2026/0604/c992a108750/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 180,
+  "id": 179,
   "title": "华南理工大学2026年附属实验学校中学部教师公开招聘启事",
   "sourceUrl": "https://www2.scut.edu.cn/hr/2026/0601/c4457a628459/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 182,
+  "id": 180,
   "title": "华南师范大学工会招聘非事业编制人员启事",
   "sourceUrl": "https://rsc.scnu.edu.cn/a/20260525/1022.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 183,
+  "id": 181,
   "title": "华南师范大学档案馆（校史文博馆）招聘非事业编制人员启事",
   "sourceUrl": "https://rsc.scnu.edu.cn/a/20260525/1020.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 184,
+  "id": 182,
   "title": "广东外语外贸大学2026年公开招聘体育专业教师综合测评通知",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/12939.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 186,
+  "id": 184,
   "title": "广东外语外贸大学2026年公开招聘专业教师综合测评通知（克罗地亚语专业）",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/12839.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 187,
+  "id": 185,
   "title": "广东外语外贸大学2026年公开招聘专业教师综合测评通知（斯瓦希里语专业）",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/12829.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 188,
+  "id": 186,
   "title": "广东外语外贸大学2026年公开招聘专业教师资格初审结果公告",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/12819.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 189,
+  "id": 187,
   "title": "广州中医药大学诚聘海内外英才",
   "sourceUrl": "https://rsc.gzucm.edu.cn/info/1003/4003.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 190,
+  "id": 188,
   "title": "广州理工学院2026年春季专任教师招聘公告",
   "sourceUrl": "https://www.gzist.edu.cn/info/1376/22453.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 191,
+  "id": 189,
   "title": "暨南大学2026年博士后全球招聘公告",
   "sourceUrl": "https://hrdam.jnu.edu.cn/2026/0413/c264a853500/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 192,
+  "id": 190,
   "title": "华南师范大学2026年公开招聘工作人员公告",
   "sourceUrl": "https://rsc.scnu.edu.cn/a/20260408/1015.html",
   "reason": "附件解析不出岗位; 华南师范大学2026年公开招聘工作人员岗位表.xls: HTTPError"
  },
  {
-  "id": 193,
+  "id": 191,
   "title": "广东技术师范大学2026年科研团队博士后、科研助理/研发工程师招聘启事 (2026/04/02)",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5156.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 194,
+  "id": 192,
   "title": "广东外语外贸大学2026年公开招聘专业教师公告",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/12689.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 195,
+  "id": 193,
   "title": "华南师范大学国际交流合作处2026年招聘非事业编制人员启事",
   "sourceUrl": "https://rsc.scnu.edu.cn/a/20260316/1012.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 196,
+  "id": 194,
   "title": "关于校内招聘国际学院教学秘书的公告",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1016/7763.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 197,
+  "id": 195,
   "title": "广东外语外贸大学2026年招聘师资博士后研究人员简章",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/12559.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 198,
+  "id": 196,
   "title": "广东外语外贸大学外国语言文学博士后科研流动站2026年科研博士后研究人员招聘简章",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/13579.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 199,
+  "id": 197,
   "title": "广东外语外贸大学应用经济学博士后科研流动站2026年科研博士后研究人员招聘简章",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/12909.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 200,
+  "id": 198,
   "title": "广东外语外贸大学法学博士后科研流动站2026年科研博士后研究人员招聘简章",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/12589.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 202,
-  "title": "华南师范大学2026年公开招聘医务人员公告",
-  "sourceUrl": "https://rsc.scnu.edu.cn/a/20260304/1010.html",
-  "reason": "附件解析不出岗位; 附件1：华南师范大学2026年公开招聘医务人员岗位需求表.x: HTTPError"
- },
- {
-  "id": 203,
+  "id": 200,
   "title": "筑梦青春，“职”等你来|华南理工大学2026年春季专职辅导员 公开招聘启事",
   "sourceUrl": "https://www2.scut.edu.cn/hr/2026/0304/c4457a619030/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 204,
+  "id": 201,
+  "title": "华南师范大学2026年公开招聘医务人员公告",
+  "sourceUrl": "https://rsc.scnu.edu.cn/a/20260304/1010.html",
+  "reason": "附件解析不出岗位; 附件1：华南师范大学2026年公开招聘医务人员岗位需求表.x: HTTPError"
+ },
+ {
+  "id": 202,
   "title": "华南师范大学外国语言文化学院2026年招聘非事业编制人员启事",
   "sourceUrl": "https://rsc.scnu.edu.cn/a/20260303/1008.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 205,
+  "id": 203,
   "title": "百万英才汇南粤丨广东外语外贸大学2026年面向海内外招聘人才公告",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/12399.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 206,
+  "id": 204,
   "title": "五邑大学2026年海内外人才招聘简章",
   "sourceUrl": "https://www.wyu.edu.cn/hr/info/1592/5851.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 207,
+  "id": 205,
   "title": "五邑大学2026年上半年公开招聘辅导员公告",
   "sourceUrl": "https://www.wyu.edu.cn/hr/info/1632/5781.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 208,
+  "id": 206,
   "title": "教学科研人员招聘",
   "sourceUrl": "https://www2.scut.edu.cn/hr/4462/list.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 209,
+  "id": 207,
   "title": "广州理工学院2026年电子信息、机械重点建设专业硕士点带头人招聘启事",
   "sourceUrl": "https://www.gzist.edu.cn/info/1376/22110.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 210,
+  "id": 208,
   "title": "华南师范大学2026年公开招聘幼儿教师公告",
   "sourceUrl": "https://rsc.scnu.edu.cn/a/20260127/1006.html",
   "reason": "附件解析不出岗位; 附件1：华南师范大学2026年公开招聘幼儿教师岗位需求表.x: HTTPError"
  },
  {
-  "id": 211,
+  "id": 209,
   "title": "广东技术师范大学退役军人教育发展研究院专任教师招聘公告",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5116.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 212,
+  "id": 210,
   "title": "肇庆学院2025年公开招聘教学科研人员、工作人员招聘会议评审考核工作安排公告",
   "sourceUrl": "https://rsc.zqu.edu.cn/info/2602/3191.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 213,
-  "title": "华南师范大学2026年公开招聘教辅人员公告",
-  "sourceUrl": "https://rsc.scnu.edu.cn/a/20260116/1005.html",
-  "reason": "附件解析不出岗位; 附件1：华南师范大学2026年公开招聘教学辅助人员岗位需求表: HTTPError"
- },
- {
-  "id": 214,
+  "id": 211,
   "title": "广东科技学院品牌中心公开招聘工作人员公告",
   "sourceUrl": "https://www.gdust.edu.cn/rsc/rsc/20260114/5929.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 215,
+  "id": 212,
   "title": "肇庆学院2025年公开招聘教学科研人员、工作人员资格复审公告",
   "sourceUrl": "https://rsc.zqu.edu.cn/info/2602/3161.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 216,
+  "id": 213,
   "title": "广州大学2026年第一次公开招聘事业编制辅导员公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1018/8011.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 217,
+  "id": 214,
   "title": "广州大学2026年第一次公开招聘合同制A岗工作人员公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1018/8021.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 218,
+  "id": 215,
   "title": "广州大学2026年第一次公开招聘事业编制管理和教辅人员公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1018/8031.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 219,
+  "id": 216,
   "title": "深圳大学博士后招聘公告",
   "sourceUrl": "https://hr.szu.edu.cn/info/1070/15721.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 220,
+  "id": 217,
   "title": "广州华商学院人工智能学院教师招聘启事",
   "sourceUrl": "https://www.gzhs.edu.cn/info/1051/8046.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 221,
+  "id": 218,
   "title": "肇庆学院2025年公开招聘二级学院院长公告",
   "sourceUrl": "https://rsc.zqu.edu.cn/info/2602/3141.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 222,
+  "id": 219,
   "title": "广东财经大学2025年集中公开招聘高层次和急需紧缺人才（第三轮）资格复审结果及有关事项公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/1225/c12800a232300/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 223,
+  "id": 220,
   "title": "广州大学纪检监察研究院优秀人才公开招聘公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1016/8001.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 224,
+  "id": 221,
+  "title": "广州大学2025年第二次公开招聘事业编制工作人员公告",
+  "sourceUrl": "https://rsc.gzhu.edu.cn/info/1018/8041.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 222,
   "title": "广东技术师范大学2025年集中公开招聘高层次和急需紧缺人才第二轮滚动招聘会议评审通知",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5076.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 225,
+  "id": 223,
   "title": "广东财经大学2025年集中公开招聘高层次和急需紧缺人才（第三轮）资格复审公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/1201/c7198a231125/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 226,
+  "id": 224,
   "title": "广州华商学院肇庆校区管理干部招聘启事",
   "sourceUrl": "https://www.gzhs.edu.cn/info/1054/8008.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 227,
+  "id": 225,
   "title": "广东省事业单位2025年集中公开招聘高层次和急需紧缺人才（肇庆学院）第二轮滚动招聘会议评审考核工作安排公告",
   "sourceUrl": "https://rsc.zqu.edu.cn/info/2602/3061.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 228,
+  "id": 226,
   "title": "广州华商学院文学院2025年教师招聘启事",
   "sourceUrl": "https://www.gzhs.edu.cn/info/1051/8047.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 229,
+  "id": 227,
   "title": "广州华商学院数字传播学院2025年教师招聘启事",
   "sourceUrl": "https://www.gzhs.edu.cn/info/1051/8048.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 230,
+  "id": 228,
   "title": "广东技术师范大学2025年面向全球招聘二级学院院长公告",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5049.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 231,
+  "id": 229,
   "title": "广东技术师范大学2025年公开招聘高层次和急需紧缺人才第二轮滚动招聘资格复审结果及直接业务考核通知",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5039.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 232,
+  "id": 230,
   "title": "肇庆学院公开招聘二级学院院长公告",
   "sourceUrl": "https://rsc.zqu.edu.cn/info/2602/2981.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 233,
+  "id": 231,
   "title": "广东财经大学2025年集中公开招聘高层次和急需紧缺人才（第二轮）资格复审结果及有关事项公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/1014/c12800a228582/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 234,
+  "id": 232,
   "title": "2025年公开招聘合同制工作人员（体育学院场馆管理员）公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/1013/c7198a228497/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 235,
+  "id": 233,
   "title": "广东财经大学2025年集中公开招聘高层次和急需紧缺人才会议评审公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/1013/c12800a228458/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 236,
+  "id": 234,
   "title": "2025-09-22 广州工商学院中青年高层次人才招聘启事",
   "sourceUrl": "http://www.gzgs.edu.cn/rsc/info/1152/2112.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 237,
+  "id": 235,
   "title": "广东技术师范大学2025年公开招聘高层次和急需紧缺人才第二轮滚动招聘资格复审公告",
   "sourceUrl": "https://rsc.gpnu.edu.cn/info/1044/5007.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 238,
+  "id": 236,
   "title": "广东财经大学2025年集中公开招聘高层次和急需紧缺人才（第二轮）资格复审公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/0915/c7198a226242/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 239,
+  "id": 237,
   "title": "广东创新科技职业学院2025年招聘公告（截止至2025.12.22）",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1j55kpt9mdq8r.shtml",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 240,
+  "id": 238,
   "title": "广东科技学院2025年秋季公开招聘博士研究生公告",
   "sourceUrl": "https://www.gdust.edu.cn/rsc/rsc/20250710/4896.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 241,
+  "id": 239,
   "title": "广东创新科技职业学院2025年招聘公告（截止至2025.9.15）",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1ihp64omfkbn0.shtml",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 242,
+  "id": 240,
   "title": "肇庆学院公开选聘托管学校校长的公告",
   "sourceUrl": "https://rsc.zqu.edu.cn/info/2602/3001.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 243,
+  "id": 241,
   "title": "华南理工大学2025年度管理助理、教学助理岗位招聘启事(实时更新）",
   "sourceUrl": "https://www2.scut.edu.cn/hr/2025/0725/c4457a621754/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 244,
+  "id": 242,
   "title": "广州理工学院2025年辅导员招聘启事",
   "sourceUrl": "https://www.gzist.edu.cn/info/1376/20910.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 245,
+  "id": 243,
   "title": "广东创新科技职业学院高层次人才招聘启事（截止至2025.9.15）",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1ihp68g20q26l.shtml",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 246,
+  "id": 244,
   "title": "东莞理工学院2025年第一批招聘聘用人员公告",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1018/7033.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 247,
+  "id": 245,
   "title": "广州华商学院后勤保卫处副处长招聘启事",
   "sourceUrl": "https://www.gzhs.edu.cn/info/1054/8005.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 248,
+  "id": 246,
   "title": "广州华商学院2025年行政教辅人员招聘启事",
   "sourceUrl": "https://www.gzhs.edu.cn/info/1054/8004.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 249,
+  "id": 247,
   "title": "广州华商学院神华AI远见研究院科研人员招聘启事",
   "sourceUrl": "https://www.gzhs.edu.cn/info/1053/8069.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 250,
+  "id": 248,
   "title": "广东财经大学2025年集中公开招聘高层次和急需紧缺人才资格复审结果等有关事项的公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/0618/c7198a222499/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 252,
+  "id": 250,
   "title": "广东科技学院教师发展中心诚聘工作人员",
   "sourceUrl": "https://www.gdust.edu.cn/rsc/rsc/20250617/3887.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 253,
+  "id": 251,
   "title": "深圳大学教师招聘公告",
   "sourceUrl": "https://hr.szu.edu.cn/info/1013/22611.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 254,
+  "id": 252,
   "title": "广东创新科技职业学院中职部招聘公告（截止至2025.9.15）",
   "sourceUrl": "http://www.gdcxxy.edu.cn/rsc/rczp/1it98p0mocndu.shtml",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 255,
+  "id": 253,
   "title": "广东财经大学关于广东省事业单位2025年集中公开招聘高校毕业生资格审核等有关事项的公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/0428/c12801a219190/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 256,
+  "id": 254,
   "title": "广东文理职业学院 长期招聘各专业副高 级",
   "sourceUrl": "https://www.gdwlxy.edu.cn/Html/Article/rczp_578_8126.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 257,
+  "id": 255,
   "title": "广东文理职业学院2026年招聘启事（二）",
   "sourceUrl": "https://www.gdwlxy.edu.cn/Html/Article/rczp_578_13262.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 258,
+  "id": 256,
   "title": "广东文理职业学院高层次人才教师长期招聘启事",
   "sourceUrl": "https://www.gdwlxy.edu.cn/Html/Article/rczp_578_13260.html",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 259,
+  "id": 257,
   "title": "东莞理工学院产业兼职教师选聘公告（第一批）",
   "sourceUrl": "https://rs.dgut.edu.cn/info/1018/6803.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 260,
+  "id": 258,
   "title": "广东医科大学2025年公开招聘事业编制工作人员公告",
   "sourceUrl": "https://rsc.gdmu.edu.cn/info/1090/2132.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 261,
+  "id": 259,
   "title": "关于广东财经大学2025年公开招聘辅导员报名确认等有关事项的公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2025/0328/c12801a217675/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 262,
+  "id": 260,
   "title": "百万英才汇南粤│广东医科大学2025年人才引进公告",
   "sourceUrl": "https://rsc.gdmu.edu.cn/info/1090/2082.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 263,
+  "id": 261,
   "title": "【百万英才汇南粤】初可佳副校长率队参加“百万英才汇南粤”春季大型综合招聘会",
   "sourceUrl": "https://rsc.gduf.edu.cn/info/1069/1931.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 262,
+  "title": "广州大学2025年第一次公开招聘合同制A岗工作人员公告",
+  "sourceUrl": "https://rsc.gzhu.edu.cn/info/1018/5111.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 263,
+  "title": "广州大学2025年第一次公开招聘编制内管理和教辅人员公告",
+  "sourceUrl": "https://rsc.gzhu.edu.cn/info/1018/5121.htm",
   "reason": "页面没有岗位表附件"
  },
  {
@@ -1501,36 +1507,54 @@
  },
  {
   "id": 284,
+  "title": "广州大学电子与通信工程学院信息（通信）专业人才招聘公告",
+  "sourceUrl": "https://rsc.gzhu.edu.cn/info/1016/4881.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 285,
+  "title": "广州大学电子与通信工程学院集成电路专业人才招聘公告",
+  "sourceUrl": "https://rsc.gzhu.edu.cn/info/1016/4891.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 286,
   "title": "广东财经大学面向海内外公开招聘院长公告",
   "sourceUrl": "https://rsc.gdufe.edu.cn/2022/0712/c12800a163965/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 285,
+  "id": 287,
   "title": "我为师生办实事——组织召开教研、教学系列岗位招聘及新教师一站式报到等信息系统培训会",
   "sourceUrl": "https://www2.scut.edu.cn/hr/2022/0302/c4437a461814/page.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 286,
+  "id": 288,
   "title": "深圳大学思想政治理论课教师招聘公告（长期招聘）",
   "sourceUrl": "https://hr.szu.edu.cn/info/1013/22591.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 287,
+  "id": 289,
+  "title": "广州大学公开招聘生命科学学院院长公告",
+  "sourceUrl": "https://rsc.gzhu.edu.cn/info/1016/4941.htm",
+  "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 290,
   "title": "各学院人才引进专员联系方式",
   "sourceUrl": "https://hr.gdut.edu.cn/info/1066/1724.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 288,
+  "id": 291,
   "title": "广州大学面向全球招聘优秀青年博士公告",
   "sourceUrl": "https://rsc.gzhu.edu.cn/info/1017/5081.htm",
   "reason": "页面没有岗位表附件"
  },
  {
-  "id": 289,
+  "id": 292,
   "title": "广东交通职业技术学院高层次人才引进、遴选及考核办法（试行）",
   "sourceUrl": "https://rsc.gdcp.edu.cn/info/1151/5422.htm",
   "reason": "页面没有岗位表附件"
