@@ -105,7 +105,7 @@
   "id": 20,
   "title": "韶关学院总务后勤部2026年12月公开招聘合同制",
   "sourceUrl": "https://www.sgu.edu.cn:443/rczpw/info/1031/3952.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 21,
@@ -183,25 +183,25 @@
   "id": 35,
   "title": "广东白云学院学科带头人招聘公告",
   "sourceUrl": "https://rlzy.baiyunu.edu.cn/info/1554/5298.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 36,
   "title": "广东白云学院优秀硕士招聘公告",
   "sourceUrl": "https://rlzy.baiyunu.edu.cn/info/1554/5278.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 37,
   "title": "广东白云学院银龄教师招聘公告",
   "sourceUrl": "https://rlzy.baiyunu.edu.cn/info/1554/5268.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 38,
   "title": "广东白云学院博士招聘公告",
   "sourceUrl": "https://rlzy.baiyunu.edu.cn/info/1554/5308.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 39,
@@ -297,7 +297,7 @@
   "id": 54,
   "title": "关于面向校内招聘管理人员的通知",
   "sourceUrl": "https://rlzy.baiyunu.edu.cn/info/1534/5498.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 55,
@@ -393,7 +393,7 @@
   "id": 74,
   "title": "韶关学院总务后勤部专职驾驶员招聘公告",
   "sourceUrl": "https://www.sgu.edu.cn:443/rczpw/info/1031/3932.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 75,
@@ -537,7 +537,7 @@
   "id": 102,
   "title": "韶关学院医学院附属医院2026年公开招聘医护人员",
   "sourceUrl": "https://www.sgu.edu.cn:443/rczpw/info/1172/3922.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 103,
@@ -585,7 +585,7 @@
   "id": 110,
   "title": "广州理工学院2026年秋季专任教师招聘公告",
   "sourceUrl": "https://www.gzist.edu.cn/info/1376/23421.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 112,
@@ -813,7 +813,7 @@
   "id": 158,
   "title": "韶关学院2026年公开招聘高层次人才（博士）资格",
   "sourceUrl": "https://www.sgu.edu.cn:443/rczpw/info/1031/3862.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 160,
@@ -904,6 +904,12 @@
   "title": "广东外语外贸大学2026年公开招聘体育专业教师综合测评通知",
   "sourceUrl": "https://rsc.gdufs.edu.cn/info/1017/12939.htm",
   "reason": "页面没有岗位表附件"
+ },
+ {
+  "id": 180,
+  "title": "珠海市北京师范大学香山中学2026年春季面向社会公开招聘事业编制教师公告",
+  "sourceUrl": "http://zhjy.zhuhai.gov.cn/ywgz/jsdw/content/post_3902833.html",
+  "reason": "公告页打不开: ReadTimeout"
  },
  {
   "id": 181,
@@ -1203,7 +1209,7 @@
   "id": 231,
   "title": "2025-09-22 广州工商学院中青年高层次人才招聘启事",
   "sourceUrl": "http://www.gzgs.edu.cn/rsc/info/1152/2112.htm",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectionError"
  },
  {
   "id": 232,
