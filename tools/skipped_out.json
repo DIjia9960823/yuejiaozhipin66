@@ -378,6 +378,12 @@
   "reason": "页面没有岗位表附件"
  },
  {
+  "id": 72,
+  "title": "“百万英才汇南粤”——韶关市教育局直属学校2026年下半年公开招聘教职员公告",
+  "sourceUrl": "http://jy.sg.gov.cn/wszw/tz/content/post_2895446.html",
+  "reason": "公告页打不开: ConnectionError"
+ },
+ {
   "id": 73,
   "title": "深圳大学金融科技学院陈海强特聘教授团队招聘副研究员启事",
   "sourceUrl": "https://hr.szu.edu.cn/info/1016/25411.htm",
@@ -597,7 +603,7 @@
   "id": 115,
   "title": "关于韶关市教育局直属学校2026年面向社会公开招聘教职员初检结论的公告",
   "sourceUrl": "http://jy.sg.gov.cn/wszw/tz/content/post_2876949.html",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectTimeout"
  },
  {
   "id": 117,
@@ -675,7 +681,7 @@
   "id": 133,
   "title": "关于韶关市教育局直属学校及所属事业单位2025年下半年及2026年上半年公开招聘专任教师（教研员）初检结论的公告",
   "sourceUrl": "http://jy.sg.gov.cn/wszw/tz/content/post_2864739.html",
-  "reason": "页面没有岗位表附件"
+  "reason": "公告页打不开: ConnectTimeout"
  },
  {
   "id": 135,
